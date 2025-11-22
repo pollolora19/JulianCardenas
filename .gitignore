@@ -1,0 +1,20 @@
+# Archivos del sistema
+Thumbs.db
+Desktop.ini
+
+# Backup/Sync
+*.bak
+~$*
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Node (si algún día se añade tooling)
+node_modules/
+
+# GitHub Pages cache temporal
+.cache/
